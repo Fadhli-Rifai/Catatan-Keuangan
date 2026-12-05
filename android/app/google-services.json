@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "873015810353",
+    "project_id": "catatnkeuanganapp-78a49",
+    "storage_bucket": "catatnkeuanganapp-78a49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873015810353:android:7a520d9c168f21e7b4f810",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8HU3Z9B_4V7UyaISNBrS1n5BSs6gjd58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
